@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "kind": "server",
+  "listen": { "host": "0.0.0.0", "port": 8080, "tlsTerminated": true },
+  "api": { "enabled": true },
+  "a2a": { "enabled": false },
+  "workspaces": {
+    "default": { "cwd": "/workspace", "config": "/app/docker/workspace.json", "trustProject": false }
+  },
+  "principals": {
+    "operator": {
+      "tokenEnv": "PENTEST_AGENT_API_TOKEN",
+      "workspaces": ["default"],
+      "roles": ["assistant", "explorer", "worker", "reviewer", "va-auditor", "verifier", "pentester", "reporter"],
+      "models": ["legacy-default"],
+      "allowModelOverride": false
+    }
+  }
+}

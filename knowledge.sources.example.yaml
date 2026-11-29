@@ -1,0 +1,50 @@
+# RAG-side source configuration. All addresses and IDs are placeholders.
+version: 1
+connections:
+  corporate-wiki:
+    kind: http
+    url: https://company.atlassian.net/wiki/api/v2/
+    # Full Authorization header from the process environment; never put a token here.
+    headersEnv:
+      Authorization: CONFLUENCE_AUTHORIZATION
+  document-export:
+    kind: http
+    url: https://document-export.example.invalid/
+    bearerTokenEnv: DOCUMENT_EXPORT_TOKEN
+sources:
+  security-wiki:
+    tenantId: example-tenant
+    kind: confluence
+    connector: confluence
+    connectionRef: corporate-wiki
+    webBaseUrl: https://company.atlassian.net/wiki/
+    scope:
+      spaceIds: ["12345"]
+      # Alternatively: pageIds: ["67890"]. Choose exactly one selection mode.
+    access:
+      mode: source-recheck
+      policyRef: wiki-document-access
+  incident-cases:
+    tenantId: example-tenant
+    kind: jira
+    connector: document-feed
+    connectionRef: document-export
+    scope:
+      dataset: approved-security-issues
+    access:
+      mode: source-recheck
+      policyRef: issue-document-access
+  policy-database:
+    tenantId: example-tenant
+    kind: database
+    connector: document-feed
+    connectionRef: document-export
+    scope:
+      dataset: approved-policy-view
+    access:
+      mode: source-recheck
+      policyRef: policy-row-access
+collections:
+  security-reference:
+    tenantId: example-tenant
+    sources: [security-wiki, incident-cases, policy-database]

@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/earendil-works/pi",
+  "commit": "abe508e1b89912adde45528136c3221eb69acdd7",
+  "version": "1.1.0",
+  "license": "../../docs/licenses/pi-MIT.txt",
+  "sources": [
+    {
+      "path": "packages/tui/src/fuzzy.ts",
+      "sha256": "0ae2bedc6a4f043d875ec415202a6e3d9e45405741359d7d2dc2855240dff633",
+      "destination": "fuzzy.ts",
+      "adaptation": "원본 그대로 복사하고 출처 주석 3줄 추가"
+    },
+    {
+      "path": "packages/coding-agent/src/modes/interactive/components/model-selector.ts",
+      "sha256": "92d70b9faffc9febf2ce0c519c7c086938bddfc5da9ad28d819f408d54e3637e",
+      "destination": "model-selector.ts",
+      "adaptation": "정렬·검색·선택 초기화·순환 이동 추출. Pi TUI/ModelRuntime 대신 Node 터미널과 공통 클라이언트 사용"
+    },
+    {
+      "path": "packages/coding-agent/src/modes/interactive/model-search.ts",
+      "sha256": "9be620174c0f25516b0c537dcd4ef9be7c9c9a145e6489e186cc6c4787b25412",
+      "destination": "model-selector.ts",
+      "adaptation": "공급자 우선 검색 문자열을 재사용하고 자체 모델 별칭 추가"
+    }
+  ]
+}

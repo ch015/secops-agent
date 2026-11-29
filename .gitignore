@@ -1,0 +1,25 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+/out/
+/artifacts/
+/targets/
+/.pi/*
+# Preserve historical assessment artifacts locally, outside Git.
+/packages/pen-agent/resources/knowledge-base/engagements/
+# Engagement run artifacts (findings, PoCs, drafts) stay local, outside Git.
+/.engagement/
+# Standalone host configuration and local state; example contains no credentials.
+/.pentest-agent.json
+/.pentest-agent-server.json
+/.pentest-agent/
+# Keep any manually restored historical checkout outside Git and installation.
+/upstream/pi/
+
+# Local target mounted into the container by docker-compose.yml.
+/workspace/

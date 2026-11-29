@@ -1,0 +1,6 @@
+rules:
+  - id: broken-rule
+    languages: [javascript]
+    severity: ERROR
+    message: "intentionally invalid rule for error-path testing"
+    pattern-either: "this-should-be-a-list-not-a-string"

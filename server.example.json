@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "kind": "server",
+  "listen": { "host": "127.0.0.1", "port": 8080 },
+  "api": { "enabled": true },
+  "a2a": { "enabled": false },
+  "workspaces": {
+    "audit": {
+      "cwd": ".",
+      "config": "config.multi-model.example.json",
+      "trustProject": false
+    }
+  },
+  "principals": {
+    "operator": {
+      "tokenEnv": "PENTEST_AGENT_API_TOKEN",
+      "workspaces": ["audit"],
+      "roles": ["assistant", "va-auditor", "verifier", "pentester", "reporter"],
+      "models": ["general", "deep"],
+      "allowModelOverride": true
+    }
+  }
+}

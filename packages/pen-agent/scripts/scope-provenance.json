@@ -1,0 +1,16 @@
+{
+  "sourceProject": "code-pentester",
+  "sourceCheckout": "../code-pentester",
+  "baseCommit": "d9be832d6efc44576ecab2c0531f30119a8bf354",
+  "capturedOn": "2026-10-28",
+  "snapshotKind": "working-tree",
+  "license": "../resources/LICENSE",
+  "adapter": "scan-scope.mjs",
+  "scope": "Adapted source_manifest scope fields, default inventory policy, source path checks and bounded file batches. Pi CLI and coverage reconciliation are separate adapters. Native workload/fanout, storage and publication runtime are not ported.",
+  "files": [
+    { "path": "lib/ch015/source-manifest.js", "sha256": "d2efe5c7978231d186fc3f97d2363e0c554588f4aa774f11b415a60f052b56b1" },
+    { "path": "lib/ch015/source-scope.js", "sha256": "ca8cae133ae47799375c9336c39fc8647830bbb1bf73cb7228a3fe53844b9703" },
+    { "path": "docs/scanner-contract.md", "sha256": "7702d658088f35ad4a6e284f77f31c48547a6fcc5917cf201d0a37dc88cfc9be" },
+    { "path": "LICENSE", "sha256": "2798891bd68d1a444fab901e2b3c9054881126fbe3560cfe1341bee73ff64744" }
+  ]
+}

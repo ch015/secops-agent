@@ -1,0 +1,17 @@
+# Local single-node run. The port is published on loopback only: the container
+# listens on 0.0.0.0 with tlsTerminated=true, so put an HTTPS reverse proxy in
+# front before exposing it beyond this machine.
+services:
+  secops-agent:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    env_file: .env
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - agent-state:/data
+      - ./workspace:/workspace:ro
+    restart: unless-stopped
+volumes:
+  agent-state:

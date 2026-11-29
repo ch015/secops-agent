@@ -1,0 +1,16 @@
+{
+  "packages": ["dev-agents", "pen-agent"],
+  "provider": {
+    "protocol": "openai-chat",
+    "model": "REPLACE_WITH_YOUR_MODEL_ID",
+    "baseUrl": "https://api.openai.com/v1/",
+    "apiKeyEnv": "OPENAI_API_KEY",
+    "maxTokens": 8192,
+    "timeoutMs": 180000
+  },
+  "thinking": "off",
+  "concurrency": 3,
+  "maxTurns": 60,
+  "idleTimeoutMs": 300000,
+  "permissions": { "allowShell": false }
+}

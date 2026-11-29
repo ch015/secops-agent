@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "note": "Static routing inventory for profiling and regression tests; entrypoint tables instruct on-demand reads, not an automatic loader.",
+  "routes": [
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/ast-preanalysis.md",
+      "when": "Phase 0.8, --mode ast인 경우",
+      "phase": "phase_0_8_ast"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/architecture.md",
+      "when": "Phase 1 진입 및 2~3 확장 모듈 선택",
+      "phase": "phase_1_architecture"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/self-verification.md",
+      "when": "Phase 3.5, 점수 산출 전 필수 검증",
+      "phase": "phase_3_5_self_verify"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/scoring.md",
+      "when": "Phase 4 및 점수 재계산/이행점검",
+      "phase": "phase_4_scoring"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/evidence.md",
+      "when": "Phase 4.5, 보고서 작성 전",
+      "phase": "phase_4_5_evidence_verify"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/ledger.md",
+      "when": "Phase 4.7, 보고서 작성 전 ledger + plan 생성",
+      "phase": "phase_4_7_ledger"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/report.md",
+      "when": "Phase 5 및 5T, 보고서/Negative/Tier 작성",
+      "phase": "phase_5_report"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/handoff.md",
+      "when": "Phase 5.1, 보고서 직후 인덱스/핸드오프",
+      "phase": "phase_5_report"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/baseline.md",
+      "when": "Phase 5B, full audit 완료 시",
+      "phase": "phase_5_report"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/regulatory.md",
+      "when": "Phase 5R, 규제 관련 Finding 존재 시",
+      "phase": "phase_5r_regulatory"
+    },
+    {
+      "entry": "skills/ch015/offsec/va/SKILL.md",
+      "path": "skills/ch015/offsec/va/references/finding-structure.md",
+      "when": "첫 후보 기록 전 및 수정 가이드/이행점검/보고서 작성",
+      "phase": "phase_1_architecture"
+    },
+    {
+      "entry": "skills/ch015/offsec/verifier/SKILL.md",
+      "path": "skills/ch015/offsec/verifier/references/autonomous.md",
+      "when": "R0-sealed → R0.5, 상류 결과 열람 전",
+      "phase": "verify"
+    },
+    {
+      "entry": "skills/ch015/offsec/verifier/SKILL.md",
+      "path": "skills/ch015/offsec/verifier/references/ingestion.md",
+      "when": "R0.5 산출물/게이트 확인 후 R0",
+      "phase": "verify"
+    },
+    {
+      "entry": "skills/ch015/offsec/verifier/SKILL.md",
+      "path": "skills/ch015/offsec/verifier/references/evidence-audit.md",
+      "when": "R1-Unified 증거/taint/응답/라이브 감사",
+      "phase": "verify"
+    },
+    {
+      "entry": "skills/ch015/offsec/verifier/SKILL.md",
+      "path": "skills/ch015/offsec/verifier/references/context-audit.md",
+      "when": "R1.5 → R1.7 → R1.8, R1-Unified 후반",
+      "phase": "verify"
+    },
+    {
+      "entry": "skills/ch015/offsec/verifier/SKILL.md",
+      "path": "skills/ch015/offsec/verifier/references/dependency-scoring.md",
+      "when": "R2 → R3 → R3.5, R1-Unified 완료 후 항상",
+      "phase": "verify"
+    },
+    {
+      "entry": "skills/ch015/offsec/verifier/SKILL.md",
+      "path": "skills/ch015/offsec/verifier/references/gap-diff.md",
+      "when": "R4, 자율 결과와 상류 결과 교차 분석",
+      "phase": "verify"
+    },
+    {
+      "entry": "skills/ch015/offsec/verifier/SKILL.md",
+      "path": "skills/ch015/offsec/verifier/references/report.md",
+      "when": "R5, 검증 보고서 작성 및 차단 시 보완 주체 확인",
+      "phase": "verify"
+    },
+    {
+      "entry": "skills/ch015/offsec/verifier/SKILL.md",
+      "path": "skills/ch015/offsec/verifier/references/compensating-controls.md",
+      "when": "R1 또는 R4, 보상 제어로 완화한 주장 검증",
+      "phase": "verify"
+    },
+    {
+      "entry": "agents/offsec/offsec-lead.md",
+      "path": "skills/ch015/common/offsec-lead/preanalysis.md",
+      "when": "Standard_Flow Phase 0 및 VA 호출 전",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "agents/offsec/offsec-lead.md",
+      "path": "skills/ch015/common/offsec-lead/va.md",
+      "when": "Standard_Flow Phase 1, VA 호출/통합/게이트",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "agents/offsec/offsec-lead.md",
+      "path": "skills/ch015/common/offsec-lead/verify.md",
+      "when": "Standard_Flow Phase 2, 그룹/라운드별 Autonomous First",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "agents/offsec/offsec-lead.md",
+      "path": "skills/ch015/common/offsec-lead/feedback.md",
+      "when": "Standard_Flow Phase 3, 이의가 남은 경우",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "agents/offsec/offsec-lead.md",
+      "path": "skills/ch015/common/offsec-lead/pentest-redteam.md",
+      "when": "Standard_Flow Phase 4/4.5, 승인된 verification_mode",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "agents/offsec/offsec-lead.md",
+      "path": "skills/ch015/common/offsec-lead/convergence-gates.md",
+      "when": "Standard_Flow Phase 5, 수렴 산출물과 능동 발행 게이트",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "agents/offsec/offsec-lead.md",
+      "path": "skills/ch015/common/offsec-lead/flow-routing.md",
+      "when": "시작 시 Standard/Parallel/Large Scale/Targeted/Compliance 선택",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "agents/offsec/offsec-lead.md",
+      "path": "skills/ch015/common/offsec-lead/convergence-rules.md",
+      "when": "Phase 5 분류 전, folding/동등성/이의 해소 판정",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/architecture.md",
+      "when": "Phase 1, 아키텍처 + M9/M10 분석",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/attack-chains.md",
+      "when": "Phase 2, 원칙 기반 심층 분석 + 체인",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/attack-categories.md",
+      "when": "Phase 3, 공격 카테고리 분석",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/creative-reasoning.md",
+      "when": "Phase 3.5, 프로젝트 고유 공격 추론",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/routing-plan.md",
+      "when": "Phase 3.8, POC 작성/실행 전 필수; poc shortcut 포함",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/poc.md",
+      "when": "Phase 4, Routing Plan 완료 후 POC 생성",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/self-verification.md",
+      "when": "Phase 4.5, POC 자체 검증",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/endpoint-sweep.md",
+      "when": "Phase 6.0, --url 및 안전 전제 확인 후",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/live-evidence.md",
+      "when": "Phase 6, 인증/응답/State Delta/인과관계 검증",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/live-routing.md",
+      "when": "Phase 6, Route A~F 선택 및 통합 검증",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/live-requests.md",
+      "when": "Phase 6, 승인된 시나리오의 HTTP 요청 구성 시",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/live-interaction.md",
+      "when": "첫 라이브 요청 전 및 추가 계정/승인/환경 정보 필요 시",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/regulatory.md",
+      "when": "Phase 5R, 규제 관련 Finding 존재 시",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/pentest/SKILL.md",
+      "path": "skills/ch015/offsec/pentest/references/finding-structure.md",
+      "when": "첫 Finding 기록 전 및 최종 Phase 5 보고서/수정 가이드",
+      "phase": "pentest"
+    },
+    {
+      "entry": "skills/ch015/offsec/redteam/SKILL.md",
+      "path": "skills/ch015/offsec/redteam/references/infrastructure-recon.md",
+      "when": "Phase 0, 공통 정찰 이후 인프라 설정 정찰",
+      "phase": "redteam"
+    },
+    {
+      "entry": "skills/ch015/offsec/redteam/SKILL.md",
+      "path": "skills/ch015/offsec/redteam/references/attack-surface.md",
+      "when": "Phase 1, AS1~AS5 공격 표면/격리 경계",
+      "phase": "redteam"
+    },
+    {
+      "entry": "skills/ch015/offsec/redteam/SKILL.md",
+      "path": "skills/ch015/offsec/redteam/references/attack-paths.md",
+      "when": "Phase 2, MITRE ATT&CK 경로 구성",
+      "phase": "redteam"
+    },
+    {
+      "entry": "skills/ch015/offsec/redteam/SKILL.md",
+      "path": "skills/ch015/offsec/redteam/references/exploit-deep-analysis.md",
+      "when": "Phase 3~4, 코드/설정 기반 가능성 및 심층 분석",
+      "phase": "redteam"
+    },
+    {
+      "entry": "skills/ch015/offsec/redteam/SKILL.md",
+      "path": "skills/ch015/offsec/redteam/references/self-verification.md",
+      "when": "Phase 4.5, 도달성/보상 제어 확인",
+      "phase": "redteam"
+    },
+    {
+      "entry": "skills/ch015/offsec/redteam/SKILL.md",
+      "path": "skills/ch015/offsec/redteam/references/va-escalation.md",
+      "when": "Phase 4.6, VA Pending_Verification.REDTEAM 수신 시",
+      "phase": "redteam"
+    },
+    {
+      "entry": "skills/ch015/offsec/redteam/SKILL.md",
+      "path": "skills/ch015/offsec/redteam/references/regulatory.md",
+      "when": "Phase 5R, 규제 관련 Finding 존재 시",
+      "phase": "redteam"
+    },
+    {
+      "entry": "skills/ch015/offsec/redteam/SKILL.md",
+      "path": "skills/ch015/offsec/redteam/references/finding-structure.md",
+      "when": "첫 Finding 기록 전 및 Phase 5 보고서/수정 가이드",
+      "phase": "redteam"
+    },
+    {
+      "entry": "skills/ch015/offsec/redteam/SKILL.md",
+      "path": "skills/ch015/offsec/redteam/references/detection-signals.md",
+      "when": "Phase 6 및 보고서, Detection Signals/SOC 권고",
+      "phase": "redteam"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/input-normalization.md",
+      "when": "Phase 0, 입력/모드/도메인/관할 및 revision 확인",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/threat-surface.md",
+      "when": "Phase 1, opinion/review 또는 consultation 컴플라이언스 예외",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/standard-binding.md",
+      "when": "Phase 2, 관련 위협의 표준/규제 근거 매핑",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/opinion.md",
+      "when": "Phase 3, opinion 모드만",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/review.md",
+      "when": "Phase 3, review 모드만",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/consultation.md",
+      "when": "Phase 3, consultation 모드만",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/regulatory-currentness.md",
+      "when": "규제 관련 Phase 2~3, 상담 포함 최신성 확인",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/code-exemplification.md",
+      "when": "Phase 4, opinion/review 및 consultation 구현 가이드 예외",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/checklist.md",
+      "when": "Phase 5, opinion/review만",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/output-formatting.md",
+      "when": "Phase 6, opinion/review 최종 출력 및 revision",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/review/feedback/SKILL.md",
+      "path": "skills/ch015/review/feedback/references/context-loading.md",
+      "when": "시작 시 및 Phase 전환 시 외부 지식 로딩 선택",
+      "phase": "review"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/technology.md",
+      "when": "Phase 0-1, 언어/프레임워크/의존성 탐지",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/domains.md",
+      "when": "Phase 0-2, 활성 기술 레이어 및 도메인 시그널",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/project-level.md",
+      "when": "Phase 0-2.5, 프로젝트 레벨 판별",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/attack-surface.md",
+      "when": "Phase 0-3, Attack Surface/Auth Topology/신뢰 경계",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/assets.md",
+      "when": "Phase 0-3.5, 자산 식별 및 Asset Register",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/endpoints.md",
+      "when": "Phase 0-4, API/자동 노출 엔드포인트 인벤토리",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/environment-directories.md",
+      "when": "Phase 0-5~0-6, 환경 변수 참조와 디렉토리",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/middleware-inventory.md",
+      "when": "Phase 0-7, 파일 크기/미들웨어/도메인 P0 우선순위",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/context-binding.md",
+      "when": "검증 완료 후 Phase 0 → Phase 1 브릿지",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/output-format.md",
+      "when": "정찰 결과 기록 시, 검증 결과와 함께 저장",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/recon.md",
+      "path": "skills/ch015/common/recon/self-validation.md",
+      "when": "Phase 0 완료 및 Phase 0.5 진입 전 필수 검증",
+      "phase": "phase_0_recon"
+    },
+    {
+      "entry": "skills/ch015/common/parallel-analysis.md",
+      "path": "skills/ch015/common/parallel-analysis/unit-decomposition.md",
+      "when": "Phase 0, 독립 Unit과 통신 경계 결정",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "skills/ch015/common/parallel-analysis.md",
+      "path": "skills/ch015/common/parallel-analysis/independent-analysis.md",
+      "when": "Phase 1, 허용된 fanout으로 독립 분석",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "skills/ch015/common/parallel-analysis.md",
+      "path": "skills/ch015/common/parallel-analysis/cross-reference.md",
+      "when": "Phase 2, Unit 간 모순/신뢰 가정 교차 검증",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "skills/ch015/common/parallel-analysis.md",
+      "path": "skills/ch015/common/parallel-analysis/synthesis.md",
+      "when": "Phase 3, 검증된 결과 통합/보고",
+      "phase": "orchestration"
+    },
+    {
+      "entry": "skills/ch015/common/parallel-analysis.md",
+      "path": "skills/ch015/common/parallel-analysis/verify-handoff.md",
+      "when": "Phase 4, R0.5-first 봉인 규칙으로 Verify 연계",
+      "phase": "orchestration"
+    }
+  ]
+}

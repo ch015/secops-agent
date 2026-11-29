@@ -1,0 +1,14 @@
+**
+!package.json
+!package-lock.json
+!agent-host/**
+!agent-runtime/**
+!packages/**
+!docker/server.json
+!docker/workspace.json
+**/node_modules
+**/.env
+**/.env.*
+**/.pentest-agent*
+**/*.log
+**/.DS_Store

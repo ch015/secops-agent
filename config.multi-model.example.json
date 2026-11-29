@@ -1,0 +1,29 @@
+{
+  "packages": ["dev-agents", "pen-agent"],
+  "schemaVersion": 2,
+  "providers": {
+    "primary": { "protocol": "openai-chat", "apiKeyEnv": "OPENAI_API_KEY" },
+    "secondary": { "protocol": "anthropic", "apiKeyEnv": "ANTHROPIC_API_KEY" }
+  },
+  "models": {
+    "general": {
+      "provider": "primary", "model": "YOUR_GENERAL_MODEL_ID",
+      "thinking": "off", "supportedThinking": ["off"], "supportsTools": true,
+      "maxTokens": 8192, "timeoutMs": 180000
+    },
+    "deep": {
+      "provider": "secondary", "model": "YOUR_REVIEW_MODEL_ID",
+      "thinking": "off", "supportedThinking": ["off"], "supportsTools": true,
+      "maxTokens": 8192, "timeoutMs": 180000
+    }
+  },
+  "routing": {
+    "default": "general",
+    "roles": { "assistant": "general", "va-auditor": "deep", "verifier": "deep" }
+  },
+  "execution": {
+    "delegateConcurrency": 3, "maxTurns": 60, "idleTimeoutMs": 300000, "executionTimeoutMs": 900000,
+    "roles": { "explorer": { "maxTurns": 20 }, "verifier": { "maxTurns": 40 } }
+  },
+  "permissions": { "allowShell": false }
+}

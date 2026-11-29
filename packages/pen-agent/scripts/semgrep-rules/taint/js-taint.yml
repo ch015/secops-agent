@@ -1,0 +1,15 @@
+rules:
+  - id: js-taint-command-injection
+    mode: taint
+    languages: [javascript]
+    severity: ERROR
+    message: "User-controlled input reaches a command-execution sink without sanitization (command injection)."
+    pattern-sources:
+      - pattern: $REQ.query
+      - pattern: $REQ.body
+      - pattern: $REQ.params
+    pattern-sanitizers:
+      - pattern: shellEscape(...)
+    pattern-sinks:
+      - pattern: exec(...)
+      - pattern: execSync(...)

@@ -1,0 +1,7 @@
+{
+  "name": "@isekai/agent-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Delegation runtime, native model sessions and tools"
+}

@@ -1,0 +1,870 @@
+{
+  "schemaVersion": 1,
+  "sourceProject": "code-pentester",
+  "sourcePath": "https://github.com/ch015/code-pentester",
+  "baseCommit": "5d2ac272e56092401747a21880017bb3781fd34c",
+  "snapshotKind": "working-tree",
+  "capturedOn": "2026-10-15",
+  "scope": "Instructions, reference material, templates, configuration and license; executable runtime is not included.",
+  "files": [
+    {
+      "path": "skills/ch015/SKILL.md",
+      "sha256": "11dd66387724958626e415ad344e677f84aba7d762943232ea628b77222e1936"
+    },
+    {
+      "path": "skills/ch015/common/compensating-control.md",
+      "sha256": "b849c5dee4e59eb49da7819aed4085aaf2fa4c97ca5156fc49de9d9ce2b9e96d"
+    },
+    {
+      "path": "skills/ch015/common/context-loading.md",
+      "sha256": "89de47f57ee89df1d1ef3575cbdee641ffce0e9ace5fe4699ce379317133ec5f"
+    },
+    {
+      "path": "skills/ch015/common/evidence-verification.md",
+      "sha256": "5efca4dcb5ad7866b01b89c9f7cc853f2fadd7ad665ce0877a242e9da10e9f0b"
+    },
+    {
+      "path": "skills/ch015/common/large-scale-flow.md",
+      "sha256": "b910da4ea8969486b0a08e2919d8f3066616372fcb83191b46bb0f342fdad914"
+    },
+    {
+      "path": "skills/ch015/common/offsec-lead/convergence-gates.md",
+      "sha256": "a68d95c2e5a068bafcc50ab00ed32b2b427c67198b798d98daa77861732820d3"
+    },
+    {
+      "path": "skills/ch015/common/offsec-lead/convergence-rules.md",
+      "sha256": "0b7dab9157fa1c4109825194cc39e30399983b960045eb4f0e172744a4e22c4c"
+    },
+    {
+      "path": "skills/ch015/common/offsec-lead/feedback.md",
+      "sha256": "a8a07bc91e7c7c096c05806d0d6debeada3f38cf232d872e88ce93a261434432"
+    },
+    {
+      "path": "skills/ch015/common/offsec-lead/flow-routing.md",
+      "sha256": "df03fb1fd0de2ec6ff84db1c412bd9098b9278bc87c2754533b2359c0f43f1a7"
+    },
+    {
+      "path": "skills/ch015/common/offsec-lead/pentest-redteam.md",
+      "sha256": "8df907ac952e1bc56697f2dd6a029cbe61ea35672911334659674e9c08f25268"
+    },
+    {
+      "path": "skills/ch015/common/offsec-lead/preanalysis.md",
+      "sha256": "ccdfc1c01ffe4f2d2b7c0defe54b7d0a1b7708eeb2dc8eefdbc71bdbc13f5375"
+    },
+    {
+      "path": "skills/ch015/common/offsec-lead/va.md",
+      "sha256": "b5ac8db488db1c33473c83250e164167caf73949156d254222f6698b8f0da828"
+    },
+    {
+      "path": "skills/ch015/common/offsec-lead/verify.md",
+      "sha256": "f3881eae8d403dd66117197f719644e5314ed9eda5d35f0fe2dd0a7e3668a82b"
+    },
+    {
+      "path": "skills/ch015/common/parallel-analysis/cross-reference.md",
+      "sha256": "94340494aaa2684ef3b33fa9c5f418913b33439eef54716303b8611940a0e10a"
+    },
+    {
+      "path": "skills/ch015/common/parallel-analysis/independent-analysis.md",
+      "sha256": "971ee1e59b568657c470e067120f7ad07c06b9cb8b414cf9c627ef3370843c94"
+    },
+    {
+      "path": "skills/ch015/common/parallel-analysis/synthesis.md",
+      "sha256": "12fe839ae272252e25cb76441c4d432abb9cde1629358ee54613ac7c3c720038"
+    },
+    {
+      "path": "skills/ch015/common/parallel-analysis/unit-decomposition.md",
+      "sha256": "979bf6ce211f75360c838a5966f6f4ba7d4dfaef116e1331e499258ef8a747ad"
+    },
+    {
+      "path": "skills/ch015/common/parallel-analysis/verify-handoff.md",
+      "sha256": "6c8b09e72f50e2d313b58607c01c7ae7f69baf4e98104c8c65459bb6ee6f64c5"
+    },
+    {
+      "path": "skills/ch015/common/parallel-analysis.md",
+      "sha256": "31b6268bc198cd4318de7fde164fd8fb31a9b84ae9e8e9c40805c736b233188b"
+    },
+    {
+      "path": "skills/ch015/common/project-scanner.md",
+      "sha256": "e4faf921d72e1b81b619d5380d91cf420104165e2cd8612c38e6a97b7e9bc8dd"
+    },
+    {
+      "path": "skills/ch015/common/recon/assets.md",
+      "sha256": "a03638bc8986082437d331d8aea5446613e9148b98b4531d311bd6ed2ffdf8de"
+    },
+    {
+      "path": "skills/ch015/common/recon/attack-surface.md",
+      "sha256": "434f0c8b2b997e9e0d715303d38020eb56c8bdde886015362f6cef12d2ffe56e"
+    },
+    {
+      "path": "skills/ch015/common/recon/context-binding.md",
+      "sha256": "5509fc0a560c235dc72ea811eefaa83cb89f865f2e3432eba365079d00b847c9"
+    },
+    {
+      "path": "skills/ch015/common/recon/domains.md",
+      "sha256": "8066e358eef6d9ec2885044ee3183f0bc5393c7a0edd2b63723a0cbe6d10699a"
+    },
+    {
+      "path": "skills/ch015/common/recon/endpoints.md",
+      "sha256": "d4cf511f07f8175733617ec1eefa805199ee30932f59af1cd4c55567f2b0b023"
+    },
+    {
+      "path": "skills/ch015/common/recon/environment-directories.md",
+      "sha256": "1fabd2e56fefa53d28849532719db9d9b7add84f94d94186e1427bcc97a267bc"
+    },
+    {
+      "path": "skills/ch015/common/recon/middleware-inventory.md",
+      "sha256": "7bb262950c2ed9e9ef77ecace3e017e81931b73603fe95825f81219c693cd150"
+    },
+    {
+      "path": "skills/ch015/common/recon/output-format.md",
+      "sha256": "864d32048c7fc250b0bc2b40b4fdf0940f95cdb9bcac484c9739d6ecd66ee4cb"
+    },
+    {
+      "path": "skills/ch015/common/recon/project-level.md",
+      "sha256": "09816072d911db339b7d5f2a1b90123b46fbfc950060cbdfdfba1f3ed2c29cbc"
+    },
+    {
+      "path": "skills/ch015/common/recon/self-validation.md",
+      "sha256": "8a342975ed2775eea968d3943ca5064419bcc7bc0a7e4d068d981798bce21cfd"
+    },
+    {
+      "path": "skills/ch015/common/recon/technology.md",
+      "sha256": "4f4d762cb924d35c68e9c50db3eb4e8dad65fae8a2e6d7130c692df0b4a2c266"
+    },
+    {
+      "path": "skills/ch015/common/recon.md",
+      "sha256": "cb5597c0db93f352cbdae5f0bb122da7d093dc10d536596744a8030705932252"
+    },
+    {
+      "path": "skills/ch015/common/report-artifacts.md",
+      "sha256": "be39228af4701aea202105e1b11d8edfb0f59168c627744b8ef09927a29c8c04"
+    },
+    {
+      "path": "skills/ch015/common/selective-read.md",
+      "sha256": "d27679b54c23fcc787ab6cb643ee3b2d39a368969c730c05a782b8e58d1772f7"
+    },
+    {
+      "path": "skills/ch015/common/taint-analysis.md",
+      "sha256": "bb0754b3f2e891ca4f6fe7b4931fda48606ca0a39a04257b9dd269dc5f2f0901"
+    },
+    {
+      "path": "skills/ch015/instruction-routes.json",
+      "sha256": "253229dd64c59bed9367af96c34be8084927517e309a454c51ad9248859fdd8b"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/SKILL.md",
+      "sha256": "39ef5b1b1e96ebaa6650442abc2c0d578e31ae91e1eefcfd355f97c08a714a65"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/architecture.md",
+      "sha256": "a15f76aa57683cc9cffaadbef2e86f4785ca9c8a6c17bc10a46a87578a1edd15"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/attack-categories.md",
+      "sha256": "33ed70984d0479eb51cba4ac705a03c636016861255c94ac3461caa25a95516d"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/attack-chains.md",
+      "sha256": "863f365fdaa1cf93154d3ed0d709bd88b5889978b8621de3638301ecce0ffda4"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/creative-reasoning.md",
+      "sha256": "049baf90de6f4aac24781526d001465fb84a88f3c635657431892ac04c1518e9"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/endpoint-sweep.md",
+      "sha256": "b34d4a4b7dab8c738a6698ee65d30105cba12fc41794b3964ae9297c867306f8"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/finding-structure.md",
+      "sha256": "194d92023ae29d21e3e3cf567e1ff55ccc1737f4650bfca300d075fea7215acd"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/live-evidence.md",
+      "sha256": "571704a17de6168e462542d541ca1f6c05f4403d0dd141b3574890b87b47c54e"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/live-interaction.md",
+      "sha256": "41dc4aefc70a6d6c2f67c85d1e2af33fd794d48500d75672f86c33751c24b349"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/live-requests.md",
+      "sha256": "356c7321cf38859d03bcf1b0aff9abd2da1ad91c33df20ee337f969832426b51"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/live-routing.md",
+      "sha256": "7b430c66967153b7cea131a91ce427fd255a78e7e58c3487b8f98cfe42375d09"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/poc.md",
+      "sha256": "73d44a2d4dac1aeb1b047ae1b35b633676e602345361835603cf4351caa57c88"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/regulatory.md",
+      "sha256": "8f89ab2f3f79e6e1a282be643c94c4d4dc03f87c885b93df3423255fe3faf632"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/routing-plan.md",
+      "sha256": "15e202ec66e2db2eba8e515241cd474269bc6f2078f8c88292189f04fb8967e6"
+    },
+    {
+      "path": "skills/ch015/offsec/pentest/references/self-verification.md",
+      "sha256": "6eb635246b7adaa8d53128128efa75f18f6b2a227d05032fb4f83660562b39ac"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/SKILL.md",
+      "sha256": "4a3382683e28da6aa3a146c8354eb66950365ab9da0ec31992f4875dda845c29"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/references/attack-paths.md",
+      "sha256": "6c6f78a9c0c9e60fcfd7caf373f352d6d34fd930ead295b4a5a57ab421721217"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/references/attack-surface.md",
+      "sha256": "e25af63fedeadd9b0c362bd2eb396e7ba959a7de739fedf638cc53d69935bb42"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/references/detection-signals.md",
+      "sha256": "ab8ada747c28b678cccaa0afae9a59e15a419add9c7b8697f2d98714b24eadd7"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/references/exploit-deep-analysis.md",
+      "sha256": "7c96f6abe732262c4d8da1cc76877d14f349c4032bb1b3c9e29c70c3eb87323e"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/references/finding-structure.md",
+      "sha256": "442cb11aea0bf70ee62c1c106a28c93dfc8d638a075c9289755588055aa06f2e"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/references/infrastructure-recon.md",
+      "sha256": "3de930ab3e0629d04c02dda7233c1b4013491f746dbedff518eda8494702263f"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/references/regulatory.md",
+      "sha256": "7ff52735438591033256c44aef785fe46de18884aa8aa5b6cca30d3ed0388383"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/references/self-verification.md",
+      "sha256": "91b5ab46d5c6c80cc25b9fcb7774824f4fe2257e4835137ffafc507932d8595d"
+    },
+    {
+      "path": "skills/ch015/offsec/redteam/references/va-escalation.md",
+      "sha256": "e8f9447d855065558d952167d9f0ec1af2d7a498bf3dc593cff6f0941a4e0bf1"
+    },
+    {
+      "path": "skills/ch015/offsec/va/SKILL.md",
+      "sha256": "2e70e59ad3fc1e34661e57bbf2db26733a4e8a817a6a9b5193cc6a13656fab93"
+    },
+    {
+      "path": "skills/ch015/offsec/va/checklists/api.yaml",
+      "sha256": "997b9be05e3d6e20c2fef9133f8db26d26649d5893cd8219100da437cfcbed80"
+    },
+    {
+      "path": "skills/ch015/offsec/va/checklists/db-layer.yaml",
+      "sha256": "13b530990c9669719fae61928354b2476d6a123d10d4c76b3cc3ad53ff6d3da5"
+    },
+    {
+      "path": "skills/ch015/offsec/va/checklists/native-client.yaml",
+      "sha256": "7fbaa98f81e70e92df12a7c1a2eda05174d0b2013e88edc6b6d502eecd5aa3ba"
+    },
+    {
+      "path": "skills/ch015/offsec/va/checklists/web-app.yaml",
+      "sha256": "7862c361bf5fb3888b318378d1918c49c48aa974569bf26b2f77699dd6aff05f"
+    },
+    {
+      "path": "skills/ch015/offsec/va/compliance.md",
+      "sha256": "3b53944e681917f3c899df2192c3d2ac2e96ecaade1524aab3493101d411c9be"
+    },
+    {
+      "path": "skills/ch015/offsec/va/concurrency.md",
+      "sha256": "597ac0514c83ab663ca58b93a331a3881d6e3a5828a8ba41c64a2b780cc52711"
+    },
+    {
+      "path": "skills/ch015/offsec/va/deep-analysis.md",
+      "sha256": "ccb294b5c5eaf50f0fa44979c0c7da9d903ac1259ec2ffb17bbe43a2a9f2a88c"
+    },
+    {
+      "path": "skills/ch015/offsec/va/depth/access-control.md",
+      "sha256": "b4831dd73f6b04f08da779f9df7d4192966ebb05a9c0ee6e199d73e2db3c0492"
+    },
+    {
+      "path": "skills/ch015/offsec/va/depth/auth-bypass.md",
+      "sha256": "ab776d9e6b5c6fcf5df318ddb4378d851268d351de64ed8355a0e29d473ae110"
+    },
+    {
+      "path": "skills/ch015/offsec/va/depth/concurrency.md",
+      "sha256": "dc029e80f0f926e788b19f1bdaac5bafd1497942d0e24b18d895b133a07c9ce2"
+    },
+    {
+      "path": "skills/ch015/offsec/va/depth/crypto-misuse.md",
+      "sha256": "b85d7aeb0eba2ce2e277fe644a757324d0391ab2c9979dac532fc80aa2ddcd3d"
+    },
+    {
+      "path": "skills/ch015/offsec/va/depth/data-flow.md",
+      "sha256": "0e1355cc75c329b86bfa3a632c339413ef4adeff7491bef6e5574e115d6cc310"
+    },
+    {
+      "path": "skills/ch015/offsec/va/depth/injection.md",
+      "sha256": "451f03ffd87d79af4c47eebe8b20ee5e98a3889c394e890f3bfde0579238f41f"
+    },
+    {
+      "path": "skills/ch015/offsec/va/depth/ssrf.md",
+      "sha256": "d77c0c08344ce343ee720a17a461a6858af4461df5093e726afec45aab30942e"
+    },
+    {
+      "path": "skills/ch015/offsec/va/principles/baas-trust-boundary.md",
+      "sha256": "8d62d1378bd62594f6d61755923c30f1270fee050e32e26b64aed6596f08cf16"
+    },
+    {
+      "path": "skills/ch015/offsec/va/principles/oauth-provider-misconfig.md",
+      "sha256": "035e0c03d9d9797177bd4976f5cfc5f0e35414432c18761fbc72ae0629c49504"
+    },
+    {
+      "path": "skills/ch015/offsec/va/principles/row-level-security.md",
+      "sha256": "68d6232014846b26c5d70b9d85dcc467197874a918ae3e470c2897ca74d7dacc"
+    },
+    {
+      "path": "skills/ch015/offsec/va/principles/webhook-integrity.md",
+      "sha256": "f0bbec3a32aa15ab669258a1e61f06b188e07d087ef91343fbb31d100cee99c9"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/architecture.md",
+      "sha256": "7ed199c7d45f775c626465cef225bb63e68f9d89724ff55ef1649b49bc8b1af7"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/ast-preanalysis.md",
+      "sha256": "dc62a68f8f7422d82df2b7702d3918e30f3993270dfe1a79af21180aa8fbf27e"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/baseline.md",
+      "sha256": "f23f49d81af97113bc3c42d9a9807fe5405442211f6a54b744e733d734c972c4"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/evidence.md",
+      "sha256": "693c86f066586f36ed3253aba5f43ec0c5e05040f0863a8d29aa77dad1ed5d01"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/finding-structure.md",
+      "sha256": "f250344eef3f73a70b73c66c3518a16077bf87796c3d1f7f8512cc3acabf2f72"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/handoff.md",
+      "sha256": "e3a278f6e867769539e0cd39feb4894a9b053e5b5b7da9bb3b13fd6fd54d3c2b"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/ledger.md",
+      "sha256": "c300e1d4e5bd8a2854a6d466963aea28cc0a342f90b57790c778d04e34a91180"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/regulatory.md",
+      "sha256": "49b2dca33f0f676b97f7e4ffd82bc7865f69d903f87b8806658144c81b8acd22"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/report.md",
+      "sha256": "951571cbaf600a323716db9cea8378ff84ba50357aa11b5984bbbabcaa748bb1"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/scoring.md",
+      "sha256": "49f143dfd9992e1f08ebb931b7197c61baa3db846bc72a9de2315d169c3cf725"
+    },
+    {
+      "path": "skills/ch015/offsec/va/references/self-verification.md",
+      "sha256": "570f3414c2f211e48a55e8a7fa15c9235ac693da9ad8d4dd77267dddbaeddf2b"
+    },
+    {
+      "path": "skills/ch015/offsec/va/regulatory.md",
+      "sha256": "6fa80c44fe7e09bb614e2b51fd33a7b7c618bee1b234f18d8e3e5ecbfdf29899"
+    },
+    {
+      "path": "skills/ch015/offsec/va/supply-chain.md",
+      "sha256": "46d4a61bc6e447edf016e82269461ca247afa64b96bb75cf109d5025cfd977c3"
+    },
+    {
+      "path": "skills/ch015/offsec/verifier/SKILL.md",
+      "sha256": "e73d83a8dd95d41dd77255577c32ecce0ab520913043cd3ec9676732d412557c"
+    },
+    {
+      "path": "skills/ch015/offsec/verifier/references/autonomous.md",
+      "sha256": "90f4e5dfa3633fcd954fb86f633b1d174f51849104ef526a4c5fe4b85cb20f38"
+    },
+    {
+      "path": "skills/ch015/offsec/verifier/references/compensating-controls.md",
+      "sha256": "4c28544860a4558e848b5c633531a02602eb33d71db2db9df50c0edb7e11ec5c"
+    },
+    {
+      "path": "skills/ch015/offsec/verifier/references/context-audit.md",
+      "sha256": "1d27e9bea730f9b755d2dbd911e42a7ef6feda0306d879cf4a7a1a7e7ff9a67e"
+    },
+    {
+      "path": "skills/ch015/offsec/verifier/references/dependency-scoring.md",
+      "sha256": "96a1e0e57524a5568a37f1262e127c598065faef5635db2d9064ae7910477fe1"
+    },
+    {
+      "path": "skills/ch015/offsec/verifier/references/evidence-audit.md",
+      "sha256": "87893b47dd2f61d96ab5e31d41f3a2e8cc577a7f3ff7a8c3d7e2a724b309657b"
+    },
+    {
+      "path": "skills/ch015/offsec/verifier/references/gap-diff.md",
+      "sha256": "a67ad2b95cecc1c5186f128f2178a5702b88300845d3f2244fdf89937d01b633"
+    },
+    {
+      "path": "skills/ch015/offsec/verifier/references/ingestion.md",
+      "sha256": "cdfc9d129aa7bc4aa655b988efee3d0eef309062a0fe01d84bdbaca4e7d5dad1"
+    },
+    {
+      "path": "skills/ch015/offsec/verifier/references/report.md",
+      "sha256": "b9dacd34d8c86b798b25335e68a3a8ec6b48026e99235c33949377ca1e855604"
+    },
+    {
+      "path": "skills/ch015/review/feedback/SKILL.md",
+      "sha256": "ae1f431bc077e80f124d5955c36679e45552004816d43acda02e86305850333c"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/checklist.md",
+      "sha256": "41e8359fb456ff1287d7840aa27ea62971d0668f7ee0302edd3e28feb1ec9a6d"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/code-exemplification.md",
+      "sha256": "e785d69ed8a2a3818cabb2e5950fbbdabdea7c1a83e759c3d6675eb68eb7c0a4"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/consultation.md",
+      "sha256": "d3b5466cdc647474d7103de40fa3c9fbebfee1331d11e6f70b3f222fe52bbb6b"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/context-loading.md",
+      "sha256": "bd157d81ba5f04fa0b689a99a5042f0e3c5d6600903f010456e791e50d0b2529"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/input-normalization.md",
+      "sha256": "8639858689a4cf8030260309c4eba3fde34311b9b9ebf23a7138cb5afdb6cf55"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/opinion.md",
+      "sha256": "49dfb3b8283a3c8f7cfff6495e1354f504b95452fc715caf5239b6439abad21b"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/output-formatting.md",
+      "sha256": "43d75f9594c6a8e22baede3471683c55f653a8de42458dbf5bde53d988096cfa"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/regulatory-currentness.md",
+      "sha256": "85a82ac20ff8a3082c992b46611b58260ecd0626af73d2b24e523f1a742b6767"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/review.md",
+      "sha256": "cd0e613a8d13d0510d01fa75a22c6853c346d649f164919df276d881dcd35d79"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/standard-binding.md",
+      "sha256": "976a613a8468624d5e82a81fd58a43474aa92eec83e266909ef45ce1c8485ddc"
+    },
+    {
+      "path": "skills/ch015/review/feedback/references/threat-surface.md",
+      "sha256": "4412b75b0573dd7100bc66669b1fb2c0eacb50114d040a9baeedbcf648f9568b"
+    },
+    {
+      "path": "commands/compliance.md",
+      "sha256": "38d251ba8f090d0574e1ac28ee6f68208234f329b48730ac769d0f28eb2cea95"
+    },
+    {
+      "path": "commands/feedback.md",
+      "sha256": "554152ee85bdb446c8570252166dc4d53a3c5f77bc0644072f935eeaa63891c2"
+    },
+    {
+      "path": "commands/fix.md",
+      "sha256": "fa669f4602e501b8eb456af201adff23a2f0cd215aa1daa0d7ca10fe7b4d39c6"
+    },
+    {
+      "path": "commands/pentest.md",
+      "sha256": "8d67d83dc16d16394a8b0ba0f3099795156c5c4adccd69ca0aedb314670f125e"
+    },
+    {
+      "path": "commands/redteam.md",
+      "sha256": "9055973720e3fcf08cbad01129d3554388ee84d149d94f79c6ec598b54f9650f"
+    },
+    {
+      "path": "commands/report.md",
+      "sha256": "65692e138421adb069c3ea07e50fc6b2f48fae4b44fcd00466f80b655ae21e9d"
+    },
+    {
+      "path": "commands/run.md",
+      "sha256": "5f31cfea3367e821e6a281b0d839259ce622dbb09294f62f8e86fd2add5bb87f"
+    },
+    {
+      "path": "commands/status.md",
+      "sha256": "e55b697ef8a413aa1320d8872a7c5f82b3494117df463ac61246b84eabfc9167"
+    },
+    {
+      "path": "commands/va.md",
+      "sha256": "8c50c820bd71274c0df80f49ddea1b41f6fc07704333076aed844f8de82bcb63"
+    },
+    {
+      "path": "commands/verify.md",
+      "sha256": "0118a5252aa021b7c6618b1f913918d8b6d830c0bb180ab1bbee33d6a0e04fa9"
+    },
+    {
+      "path": "agents/ciso.md",
+      "sha256": "a3561e63b0cc6fa032e3f0f6af63b740ed58488923aa49ed8f94b7dcd95d5228"
+    },
+    {
+      "path": "agents/offsec/offsec-lead.md",
+      "sha256": "5befa183712b5419845f81cc54f18ee5c49ba11ad0caa9615c5d324a03bfb4bd"
+    },
+    {
+      "path": "agents/offsec/pentester.md",
+      "sha256": "aaa94988d9a2a24d1ad5fdfba3963cd90eded7cf9c6cd353225f4e3b9140d129"
+    },
+    {
+      "path": "agents/offsec/va-auditor.md",
+      "sha256": "9e41dd192ec3bd0203b3f28b5870d7a5e92aab835593d1e9182d7667edea495f"
+    },
+    {
+      "path": "agents/offsec/verifier.md",
+      "sha256": "2b492b97622f235328a0297e86c74094f8ee241265080d49911f57d0af9dddf8"
+    },
+    {
+      "path": "agents/review/review-lead.md",
+      "sha256": "ef7f9915914cbdf9b506a41cad276996f629606e699668f896d14a4ff537bca2"
+    },
+    {
+      "path": "knowledge-base/README.md",
+      "sha256": "ffc821888927090c6b76ef26aae4e0f62ff3432619771e836058ecef30e0378f"
+    },
+    {
+      "path": "knowledge-base/conventions/finding-id-naming.md",
+      "sha256": "0600a044b9cfcddaf658af8ec36be573bb47b0d3dd3f81c091e6ea29a81b9fb6"
+    },
+    {
+      "path": "knowledge-base/patterns/coverage-matrix.yaml",
+      "sha256": "1ff38bc4c2dfecc65d2cfc15bbc3b63e50ebbf57e2f0df7b607c6ee0ae313952"
+    },
+    {
+      "path": "knowledge-base/patterns/domain_issue_map.yaml",
+      "sha256": "5191e8e6085f71e0ebf2f84338935c9e65b039e8c4c554434d4931540a492ccf"
+    },
+    {
+      "path": "knowledge-base/patterns/false_positive_patterns.yaml",
+      "sha256": "9b7440dee13b27c185c7d171e82f580ddff296c814d1fbd6346087ef6053644a"
+    },
+    {
+      "path": "knowledge-base/patterns/known_findings.yaml",
+      "sha256": "873226ca574f03af7aa18e9e3c4dc7fb0d5b8dbe19a2ce64518bd79a54d58a17"
+    },
+    {
+      "path": "knowledge-base/standards/nist-sp800-select.yaml",
+      "sha256": "f72cce48a37a4d5ec41ac04a0005faa74f6e82b33d9c4a499723c65eaf541751"
+    },
+    {
+      "path": "knowledge-base/standards/owasp-api-top10.yaml",
+      "sha256": "e0c95fe7f5ffac20c89c20447fecc2e583c1c3e897e24d0efb9bfed2b65d22f1"
+    },
+    {
+      "path": "knowledge-base/standards/owasp-asvs-v4.yaml",
+      "sha256": "16a1b2e527e8c231014bf3b354f0928c971255a09e7fdad484bcf7fbb217be33"
+    },
+    {
+      "path": "knowledge-base/standards/owasp-masvs-v2.yaml",
+      "sha256": "7b6e13a422ac79a5534c12383b6079bf119695c0cd0b3b21417b226463291279"
+    },
+    {
+      "path": "knowledge-base/standards/owasp-top10.yaml",
+      "sha256": "4ee0fe6976e92fcbf2290dcd5bb4217aef54acd1bce8f90ee18439ff96d20aac"
+    },
+    {
+      "path": "knowledge-base/standards/pci-dss-v4.yaml",
+      "sha256": "1addc62fa4637005bfe8ec9d759ce29d050dec1f19fb5a3629d338633c76b45a"
+    },
+    {
+      "path": "knowledge-base/standards/privacy-regulations.yaml",
+      "sha256": "e7295172bb3ef0534bbc1731208f9278e21c55430f73c1111ec9f2f61e5d1f4b"
+    },
+    {
+      "path": "knowledge-base/standards/registry.yaml",
+      "sha256": "7514ceb474f79b3cec5e587780e1d22bf208842b8224cd4a234d0437ebe0f455"
+    },
+    {
+      "path": "knowledge-base/tier1-dimensions/a1-auth.md",
+      "sha256": "77c3b0c35b60fa3d4828e0a152e0b509fbbebfe6c380da3b8b306b92da30da8a"
+    },
+    {
+      "path": "knowledge-base/tier1-dimensions/a2-authz.md",
+      "sha256": "0a44f00986a6e80474b27b68f0d23d28724d13589ee50d81726c268ea95296e9"
+    },
+    {
+      "path": "knowledge-base/tier1-dimensions/a3-dataflow.md",
+      "sha256": "6b2b1b398c94ebbd0fb64ea1b3be3ea195e3990f0fcf4b92eee8579a77873119"
+    },
+    {
+      "path": "knowledge-base/tier1-dimensions/a4-io.md",
+      "sha256": "70bdb92b06b7ae47280223dbb69bf6508b6d6a6ed72fc142eae8168a0fbfd772"
+    },
+    {
+      "path": "knowledge-base/tier1-dimensions/a5-secret.md",
+      "sha256": "94093b320233ae62070ed0ba681a9f6d9265c2dffec6c643a76098cb0b17fe67"
+    },
+    {
+      "path": "knowledge-base/tier1-dimensions/a6-deps.md",
+      "sha256": "20185e3c4facd3825721e6a4d640a1d40c4e3c7c1e0d90ee682d23d0a898525e"
+    },
+    {
+      "path": "knowledge-base/tier1-dimensions/a7-error.md",
+      "sha256": "fd3fde7ae6fa3caa7c4f0dccdfbe58534315fc90f2b5d079e461fa7c0ba50eb9"
+    },
+    {
+      "path": "knowledge-base/tier1-dimensions/a8-resource.md",
+      "sha256": "4e52623509ba646363e95a7ad27a8b13bc2267c40e09932e210788b9259f6e32"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/ai-agent.md",
+      "sha256": "5b236f5e93dfbe04d8ecf7c9faa936a1f84a5e51a126f95fa7c59b92d4e791d1"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/cloud-aws.md",
+      "sha256": "434a7566db4a6507e32486caf8f8ca811b9e27c77134a3b9dc29c7ebd7b1f53c"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/cloud-k8s.md",
+      "sha256": "219563d01654a8104ef8edfd468ea9d05601c5e34279b3ec5c447653e2467ec7"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/cloud.md",
+      "sha256": "c22117676bb9d10f6c5e25967d6218473dd652725f5a71cae648887f6631bf3f"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/commerce.md",
+      "sha256": "bd29102263d3479e28de043bd73288ec5b027d0c07ed8e5040b95249b990b06a"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/native-client.md",
+      "sha256": "5aaad573fbf049d0d6baa19f9f1b0cadafee25b5eac1cd2f41ecff6377730f4b"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/payment.md",
+      "sha256": "d15fb864992dc662ee89e7afbae916602a6e25c4d4a8b6dee31caef49fe5e7c3"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/registry.yaml",
+      "sha256": "7343ea501a5598e30eb596cbf035fd2372604d73530a92a67e42fa948c4703c4"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/sdk.md",
+      "sha256": "6951618a7d9aaa74cc313f796feb441e056b4dd6ad74c55bf589dfa5dfca760b"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/tee-enclave.md",
+      "sha256": "2cd875d871b9f52ed7ce9ba80978029ccbee856a6cd74ff47e08e9057ea270b9"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/web3-wallet.md",
+      "sha256": "7e2833c87ac19208369cc92e33e7acd5949730fbfb3522f77cf81512e7d942ef"
+    },
+    {
+      "path": "knowledge-base/tier2-overlays/web3.md",
+      "sha256": "7c3932507bd195a208436611e09a7f76c80ee7491888794ffc11c91dc8360536"
+    },
+    {
+      "path": "templates/baseline-snapshot.template.yaml",
+      "sha256": "a93108bcd9a8b10ae73ca2264beeb01dbaa1afd05cbf4bfd2f9756c844bab9eb"
+    },
+    {
+      "path": "templates/compliance-report.template.md",
+      "sha256": "db1a372ca688c4d3666109f4c4be15f45e3bd2b1ae30ad3fe0dc3e2d8336d8f2"
+    },
+    {
+      "path": "templates/convergence-classification.template.yaml",
+      "sha256": "54e0db3f95634449b137ced1e91c6556163d50a5c183d806ac2ddd5d33c6cc97"
+    },
+    {
+      "path": "templates/executive-summary.template.md",
+      "sha256": "a19a38a4ced971d3863006375dab6e16a2b5028a2f9443bed0dc233e4e82605d"
+    },
+    {
+      "path": "templates/feedback-opinion.template.md",
+      "sha256": "da0df3ba2cfe285e1a35bbd29552b75152a0510bfab5050c2aaac9bac909f659"
+    },
+    {
+      "path": "templates/feedback-spec.template.md",
+      "sha256": "b4612af4d59272e32afd4d78877f4394bc1ec8fe46642ef78856501ac8970986"
+    },
+    {
+      "path": "templates/finding-detail.template.md",
+      "sha256": "8c99f3ad2bdfa956cc2e50cf0c8cf384d61d630892abcc657551d830d6090dfc"
+    },
+    {
+      "path": "templates/findings-index.template.yaml",
+      "sha256": "4638d399f428f3066fafe7dc6ad861a4c4372827e679482c6bace2c318f70a2e"
+    },
+    {
+      "path": "templates/pentest-plan.template.yaml",
+      "sha256": "8c67422109216d80ac9ed37913005cdcc5fafcc4c788f0cf2041fadd146e503d"
+    },
+    {
+      "path": "templates/pentest-report.template.md",
+      "sha256": "fd77d1fc400ba7113d87eab0e0b9b996fa6dc4d74daa526555802af64d86c383"
+    },
+    {
+      "path": "templates/pentest-verified-report.template.md",
+      "sha256": "6bfde18ab18ac273d7475b1f05316949f27ac698a10c06ccbc4f239ab7f5c4a6"
+    },
+    {
+      "path": "templates/raw-findings-ledger.template.yaml",
+      "sha256": "06ba4c13f35babe670b841d31c1fb0249c0047d9824b2403d98a1c4b25420dba"
+    },
+    {
+      "path": "templates/redteam-report.template.md",
+      "sha256": "7aa4566c49751c84bf2dc10e1b015f7ca32108e7feb3fb43bda3993298b9c762"
+    },
+    {
+      "path": "templates/security-backlog.template.md",
+      "sha256": "d0192589282b540f6216a19643d050c7f94ff1974705bea3c2b51adc7f979c18"
+    },
+    {
+      "path": "templates/va-delta.template.yaml",
+      "sha256": "53b6829166317e0a267e5835fbb188220866327a24a3afc55e2a81a24198d2f3"
+    },
+    {
+      "path": "templates/va-handoff.template.yaml",
+      "sha256": "c19b82b451561a17a2a7d64c90b7cd4b17eb1cc9bb4f7ac28baa36cd89798f62"
+    },
+    {
+      "path": "templates/va-report.template.md",
+      "sha256": "81ed064ec1df267827d32cfaebee1c540f5aab1b586b022f9e248a73692aca78"
+    },
+    {
+      "path": "templates/verify-report.template.md",
+      "sha256": "ce9201a7ab5d0bdce81117b560eab58df48d6186b30e8db4e2f9f499391027af"
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "02cb2103efe0afe7ac52c0460219e61a2308f72e83b0e79030814f1d2ce4bc67"
+    },
+    {
+      "path": "docs/agent-runtime-env.md",
+      "sha256": "743f84a47ac32476e8c5ea2dfb5992cbcf8d0776e9fc066fc0beac06d753d78f"
+    },
+    {
+      "path": "docs/analysis-at-scale.md",
+      "sha256": "d1801bcdc5521742c9804d2a0ddde7a775f3ff598259687261b15c08b5bc7e66"
+    },
+    {
+      "path": "docs/analysis-contract.md",
+      "sha256": "9fc9042dc7fe38a4bc81e3b39aa6ae33d9fd11513d8445f1f00d26862e557d93"
+    },
+    {
+      "path": "docs/analysis-reliability-improvements-2026-09-04.md",
+      "sha256": "d7ca1c651b8c98faaf62cf982ef0f3152833ed81ab758c330e873d21aab26734"
+    },
+    {
+      "path": "docs/analysis-storage-plan.md",
+      "sha256": "7bbb8ad2b7b723b91f58125a0500bca81310621476f73c230e1820e116d5036c"
+    },
+    {
+      "path": "docs/analysis-storage.md",
+      "sha256": "a4516b1b5e7575e167313b962c1f89f369663c21cd83b1a557f4c3dacf8f959c"
+    },
+    {
+      "path": "docs/ast-mode-setup.md",
+      "sha256": "f5c9ab0cc1259507a3e6da19bf809984d07e770d4df8b1328c9d8fff59208823"
+    },
+    {
+      "path": "docs/configuration-guide.md",
+      "sha256": "6df3dd12131dda6639a5d24665c2d4d5a5deef27ce0a9b849e4a556e01275389"
+    },
+    {
+      "path": "docs/coverage-at-scale-plan.md",
+      "sha256": "2ecc8b87de33de394d6ea556e4f9af939418560bda6902a545535419cf249f65"
+    },
+    {
+      "path": "docs/directory-structure.md",
+      "sha256": "d32dedb8df38b04bbfadb7d831f3a150ff6eeb3b37ca5325e9e3d1d43110ba0e"
+    },
+    {
+      "path": "docs/finding-ledger-export.md",
+      "sha256": "2a74c1b3b4f9caf9f5f0afa293cbb4e093c5857d76235aedf6fb4dced129117c"
+    },
+    {
+      "path": "docs/harness-engineering-plan.md",
+      "sha256": "125f7b153978de5c241cc3d65a2f85ec8de926b89ca2323b0398fbb44f972cc6"
+    },
+    {
+      "path": "docs/installation.md",
+      "sha256": "256f016c85667fc06e1aeb8e5779259d55c366634b363e26e7f08be1851d9916"
+    },
+    {
+      "path": "docs/instruction-layout.md",
+      "sha256": "32ba7ad438c893deb201351efee6931bc3739e8b72a12c9de8e22203de7a08a4"
+    },
+    {
+      "path": "docs/refactoring-baseline-2026-10-14.md",
+      "sha256": "7edb0d9cff709e59e21eeaff9ac2a882f10b979a9da35979df5df0258440a8aa"
+    },
+    {
+      "path": "docs/refactoring-review-2026-10-14.md",
+      "sha256": "adc32ff976a4245332cfceba39bcab2f3091c782c0a5c21524c9a114a4726c92"
+    },
+    {
+      "path": "docs/resilience-adoption-plan.md",
+      "sha256": "65533e875aa7ef73cc672a8d0e69d4562edf11904ce9d0d1adfcf2c2806e1cfd"
+    },
+    {
+      "path": "docs/root-broker-review-2026-09-08.md",
+      "sha256": "0d399dccf5bd5591536cc6b5fd0024a0c4b8c01086e0a575fe64a5c168d23f5f"
+    },
+    {
+      "path": "docs/runtime-stability-review-2026-09-08.md",
+      "sha256": "099212679143ad8e3f30069a280c2cd1978241eb479b82e4a8019d295e299a45"
+    },
+    {
+      "path": "docs/scanner-contract.md",
+      "sha256": "7702d658088f35ad4a6e284f77f31c48547a6fcc5917cf201d0a37dc88cfc9be"
+    },
+    {
+      "path": "docs/upgrade-analysis-20260420.md",
+      "sha256": "87f131db1c8d5a5d00cd59ba080dbc43c628f78f6eefd31752f9c3bb261c4615"
+    },
+    {
+      "path": "scripts/install/api.md",
+      "sha256": "f71e8ad7c9a88eac370d872d64fca15b6433e7c5029d076b26c07489e1c45e07"
+    },
+    {
+      "path": "scripts/install/claude-native.md",
+      "sha256": "510b620f6af7f7a13aeccf6d0264777f2265fa3d36642fbfc72e6458c1760c63"
+    },
+    {
+      "path": "scripts/install/codex-native.md",
+      "sha256": "c065028eb6a46f78ac2ed85040421dac7e891fbe8e0beb5ac052153ddb8b1000"
+    },
+    {
+      "path": "scripts/install/native-broker.md",
+      "sha256": "33b4ea9825bee0bb456fccbc74b111e1cf1c9d189a5c87acb8190de39694f6bb"
+    },
+    {
+      "path": "scripts/install/native-execution.md",
+      "sha256": "7432950b0cc0e2a873d280d42dfb35b52f6a9c82cd2bd63c3f5c5840906a0075"
+    },
+    {
+      "path": "scripts/install/runtime-contract.md",
+      "sha256": "8eae98d712952d40b581aeef4dcaf368c6851b3861aa28caafe7f7c9294654e1"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "2798891bd68d1a444fab901e2b3c9054881126fbe3560cfe1341bee73ff64744"
+    },
+    {
+      "path": "ch015.config.json",
+      "sha256": "87081b01376b75e8c82611fa188958b71bf9e3d0ad7c173109eeb160b0bd4de5"
+    },
+    {
+      "path": "glossary.yaml",
+      "sha256": "131a0489066e3a560776f75776481f78fba116e75855c34d9fb092d6dca10f10"
+    }
+  ],
+  "localModifications": [
+    "docs/README.md",
+    "docs/analysis-storage-plan.md",
+    "docs/analysis-storage.md",
+    "docs/finding-ledger-export.md"
+  ],
+  "localModificationNote": "Files listed in localModifications were edited when publishing secops-agent (organization-specific references generalized)."
+}

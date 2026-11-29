@@ -1,0 +1,22 @@
+rules:
+  - id: js-eval-call
+    languages: [javascript]
+    severity: ERROR
+    message: "eval() of dynamic input is a code-injection sink."
+    pattern: eval(...)
+  - id: js-child-process-exec
+    languages: [javascript]
+    severity: WARNING
+    message: "child_process exec/execSync call site (command-execution sink)."
+    # Gated on a child_process import so ordinary .exec() (RegExp.prototype.exec,
+    # db.exec, prepared statements) in files that never import child_process is not
+    # reported. This enumerates sink positions; reachability is the taint rule's job.
+    patterns:
+      - pattern-either:
+          - pattern: exec(...)
+          - pattern: execSync(...)
+          - pattern: $CP.exec(...)
+          - pattern: $CP.execSync(...)
+      - pattern-inside: |
+          $CP = require('child_process');
+          ...

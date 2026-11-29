@@ -1,0 +1,9 @@
+secops-agent
+Copyright 2026 CH015
+
+This product includes software and material from:
+- code-pentester (https://github.com/ch015/code-pentester), MIT License,
+  vendored under packages/pen-agent/resources (see packages/pen-agent/provenance.json
+  and packages/pen-agent/resources/LICENSE).
+- Pi (MIT License, Copyright (c) 2025 Mario Zechner): extracted model-selector
+  behavior; see docs/pi-decoupling.md and docs/licenses/pi-MIT.txt.

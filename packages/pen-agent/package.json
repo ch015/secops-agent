@@ -1,0 +1,7 @@
+{
+  "name": "@isekai/pen-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Security roles, skills and provenance-preserving methodology resources"
+}

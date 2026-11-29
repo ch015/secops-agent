@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "requiredTools": ["agent_list", "agent_run"],
+  "execution": { "maxTurns": 60, "idleTimeoutMs": 300000, "executionTimeoutMs": 900000 },
+  "review": {
+    "producerRole": "va-auditor",
+    "reviewerRole": "verifier",
+    "maxRejections": 2,
+    "maxInitialTasks": 12
+  }
+}
